@@ -1,6 +1,6 @@
 {
     "name": "Matrix (base)",
-    "version": "16.0.1.0.0",
+    "version": "18.0.1.0.0",
     "category": "Hidden/Tools",
     "summary": "Conexión con Matrix y envío de mensajes a salas sin cifrar. "
     "Base para módulos de notificaciones.",
